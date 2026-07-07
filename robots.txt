@@ -1,0 +1,13 @@
+# Zeexpress Website - Robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://zeexpress.ng/sitemap.xml
