@@ -1,12 +1,12 @@
-# Zeexpress Website - Robots.txt
+# Zeexpress Robots.txt
+# SEO Configuration for Zeexpress Website
 
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /private/
-Disallow: /temp/
 
-# Crawl delay
+# Crawl delay (1 second)
 Crawl-delay: 1
 
 # Sitemap

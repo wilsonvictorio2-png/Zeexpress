@@ -1,262 +1,174 @@
-# Zeexpress - Professional Dispatch & Logistics Website
+# Zeexpress Website 🏍️
 
-## Overview
+**Rain. Flood. We Deliver.**
 
-Zeexpress is a modern, responsive website for a dispatch and logistics company operating in Nigeria. The website showcases services, provides real-time quote calculations, and offers a seamless user experience across all devices.
+Zeexpress is a professional, modern website for a fast bike dispatch service operating across Lagos, Nigeria.
 
-## Features
+## 🎨 Features
+
+### 🎭 Brand & Design
+- **Colors**: Deep Purple (#6B2C91) + Gold/Yellow (#FFD700)
+- **Theme**: "Rain. Flood. We Deliver." - Fast bike dispatch
+- **Responsive**: Works perfectly on all devices (desktop, tablet, mobile)
+- **Animations**: Smooth transitions, scroll animations, floating effects
 
 ### 🚀 Core Features
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Service Showcase**: Comprehensive display of dispatch and logistics services
-- **Real-time Quote Calculator**: Customers can get instant quotes based on:
-  - Service type (Same-day, Next-day, Standard)
-  - Package weight
-  - Package type (Documents, Electronics, Fragile items, etc.)
-  - Pickup and delivery locations
-- **Detailed Pricing**: Transparent rate structure with weight and package type surcharges
-- **Company Information**: About page with mission, values, and customer testimonials
-- **Contact Forms**: Easy communication channels for customers
-- **SEO Optimized**: Includes robots.txt and sitemap.xml
+- **Instant Quote Calculator**: Get delivery costs in seconds
+  - Service types: Express, Standard, Scheduled
+  - Weight surcharges
+  - Package type fees (documents, food, electronics, fragile)
+- **WhatsApp Integration**: Direct booking links
+- **Transparent Pricing**: Complete rate breakdown
+- **Service Pages**: Home, Rates, About
+- **Contact Forms**: Easy customer communication
+- **Mobile-Friendly**: Perfect for on-the-go booking
 
-### 💎 Design Features
-- Modern, professional color scheme (Primary: #FF6B35, Secondary: #004E89)
-- Smooth animations and transitions
-- Interactive elements with hover effects
-- Mobile-first responsive approach
-- Accessibility-friendly design
+### 📱 Services
+- **Express Same-Day**: 1-2 hours delivery (₦500 base + ₦50/km)
+- **Standard**: 2-4 hours delivery (₦300 base + ₦30/km)
+- **Scheduled**: Next day delivery (₦200 base + ₦20/km)
+- **Lagos Wide Coverage**: From Surulere to Lekki, Ikeja to Ajah
 
-### 🛠️ Technical Features
-- Vanilla JavaScript (No framework dependencies)
-- CSS Grid and Flexbox layouts
-- Intersection Observer for scroll animations
-- Form validation
-- Mobile menu with hamburger toggle
-- Smooth scrolling navigation
-
-## Project Structure
+## 📂 Project Structure
 
 ```
 zeexpress-website/
 ├── index.html              # Home page
-├── rates.html              # Pricing and rates page
-├── about.html              # Company information page
+├── rates.html              # Pricing & rates
+├── about.html              # Company info
 ├── css/
-│   ├── style.css          # Main styles
-│   ├── animations.css     # Animation keyframes and classes
-│   └── responsive.css     # Mobile and tablet styles
+│   ├── style.css           # Main styles (purple & gold theme)
+│   ├── animations.css       # Animations
+│   └── responsive.css       # Mobile responsiveness
 ├── js/
-│   ├── main.js            # Navigation and main functionality
-│   ├── quote.js           # Quote calculator logic
-│   └── animations.js      # Animation initialization
-├── images/                # Image assets
-├── robots.txt             # SEO robots configuration
-├── sitemap.xml            # XML sitemap for search engines
-└── README.md              # This file
+│   ├── main.js             # Navigation & core functionality
+│   ├── quote.js            # Quote calculator logic
+│   └── animations.js        # Scroll animations
+├── sitemap.xml
+├── robots.txt
+└── README.md
 ```
 
-## Color Palette
-
-- **Primary Color**: #FF6B35 (Orange)
-- **Secondary Color**: #004E89 (Dark Blue)
-- **Accent Color**: #1B998B (Teal)
-- **Light Background**: #F7F7F7
-- **Dark Text**: #1A1A1A
-- **Light Text**: #666666
-
-## Pricing Structure
-
-### Service Types
-- **Same-Day Delivery**: ₦2,500 base + ₦50/km
-- **Next-Day Delivery**: ₦3,500 base + ₦30/km
-- **Standard Delivery**: ₦2,000 base + ₦20/km
-
-### Weight Surcharges
-- 0-2 kg: No charge
-- 2-5 kg: +₦500
-- 5-10 kg: +₦1,000
-- 10-20 kg: +₦2,000
-- 20+ kg: Custom quote
-
-### Package Type Surcharges
-- Documents & General Goods: No charge
-- Fragile Items: +₦1,500
-- Electronics: +₦2,000
-- Perishables: +₦3,000
-
-## Getting Started
-
-### Prerequisites
-- A modern web browser
-- Text editor or IDE
-- (Optional) Node.js for local development server
+## 🛠️ How to Use
 
 ### Local Development
+1. Open `index.html` in your browser
+2. Test the quote calculator
+3. Try WhatsApp links (they work on mobile)
 
-1. Clone or download this repository
-2. Open `index.html` in your web browser
-3. Edit files in your preferred text editor
-4. Changes will reflect when you refresh the browser
-
-### Using a Local Server
+### With a Local Server
 
 **Python 3:**
 ```bash
 python -m http.server 8000
+open http://localhost:8000
 ```
 
-**Python 2:**
-```bash
-python -m SimpleHTTPServer 8000
-```
-
-**Node.js (http-server):**
+**Node.js:**
 ```bash
 npx http-server
 ```
 
-Then visit: `http://localhost:8000`
+## 🎨 Customization
 
-## Customization
-
-### Update Company Information
-1. **Navigation**: Edit `.nav-brand h1` in HTML files
-2. **Contact Details**: Update footer contact section
-3. **Rates**: Modify pricing in `js/quote.js` (pricingConfig object)
-4. **Services**: Edit service cards in HTML pages
-
-### Modify Colors
-Update CSS variables in `css/style.css`:
+### Colors
+Edit in `css/style.css`:
 ```css
 :root {
-    --primary-color: #FF6B35;      /* Orange */
-    --secondary-color: #004E89;    /* Dark Blue */
-    --accent-color: #1B998B;       /* Teal */
-    /* ... other colors ... */
+    --primary-color: #6B2C91;      /* Deep Purple */
+    --secondary-color: #FFD700;    /* Gold/Yellow */
 }
 ```
 
-### Add Images
-1. Place images in the `images/` folder
-2. Update `src` attributes in HTML files
-3. For lazy loading, use `data-src` attribute instead of `src`
+### Contact Info
+Update in all HTML files:
+- WhatsApp: `+234 816 441 8795`
+- Instagram: `@zeexpress.ng`
+- Hours: `24/7 Available`
 
-## Features in Detail
+### Pricing
+Edit in `js/quote.js` - `pricingConfig` object:
+- Service types and their rates
+- Weight surcharges
+- Package type surcharges
 
-### Quote Calculator
-- Real-time calculation based on service type and distance
-- Weight-based surcharges
-- Package type classification
-- Tax calculation (7.5% VAT)
-- Email notification integration ready
+## 📊 Pricing Structure
 
-### Animations
-- Page load fade-in effects
-- Scroll-triggered animations
-- Hover effects on interactive elements
-- Parallax scrolling on hero section
-- Smooth transitions throughout
+### Service Types
+| Service | Base Rate | Per km | Time |
+|---------|-----------|--------|------|
+| Express | ₦500 | ₦50 | 1-2 hours |
+| Standard | ₦300 | ₦30 | 2-4 hours |
+| Scheduled | ₦200 | ₦20 | Next day |
 
-### Responsive Design
-- **Desktop**: Full layout (1200px+)
-- **Tablet**: Optimized grid layouts (768px-1199px)
-- **Mobile**: Single column layouts (480px-767px)
-- **Small Mobile**: Enhanced typography and spacing (< 480px)
+### Package Types
+| Type | Surcharge |
+|------|----------|
+| Documents | ₦0 |
+| General Goods | ₦0 |
+| Food/Takeaway | ₦200 |
+| Fragile | ₦500 |
+| Electronics | ₦800 |
 
-## Browser Support
+### Weight Surcharges
+| Weight | Surcharge |
+|--------|----------|
+| 0-2 kg | ₦0 |
+| 2-5 kg | ₦200 |
+| 5-10 kg | ₦500 |
+| 10-20 kg | ₦1,000 |
+| 20+ kg | Custom quote |
 
+## ⭐ Key Features
+
+✅ **Fast & Reliable**: Bike dispatch with real-time tracking  
+✅ **Easy Booking**: One-click WhatsApp booking  
+✅ **Transparent Pricing**: No hidden charges  
+✅ **24/7 Support**: WhatsApp available anytime  
+✅ **Volume Discounts**: Special rates for businesses  
+✅ **Mobile-First**: Optimized for smartphone users  
+✅ **SEO Ready**: Meta tags, structured HTML  
+✅ **Professional Design**: Modern, clean interface  
+
+## 📱 Browser Support
 - Chrome (latest)
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
-## Performance Optimization
+## 🚀 Deployment
 
-- Lazy loading for images
-- Minified CSS and JavaScript recommended for production
-- Optimized image formats
-- Efficient animations using CSS transforms
-- No external dependencies (fast loading)
+### Recommended Hosts
+- **Netlify** (drag & drop)
+- **Vercel** (git integration)
+- **GitHub Pages** (free)
+- **Shared Hosting** (traditional)
+- **AWS S3** (cloud)
 
-## SEO Optimization
+### Quick Deploy to Netlify
+1. Push to GitHub
+2. Connect repo to Netlify
+3. Auto-deploys on every push
 
-- Meta descriptions for all pages
-- Semantic HTML structure
-- XML sitemap included
-- robots.txt configured
-- Mobile-friendly responsive design
-- Fast page load times
-- Proper heading hierarchy (H1, H2, H3)
+## 📈 Future Enhancements
 
-## API Integration Ready
+- [ ] Real GPS tracking integration
+- [ ] Email quote confirmations
+- [ ] Order history dashboard
+- [ ] Payment gateway integration
+- [ ] Rider app
+- [ ] Customer reviews/ratings
+- [ ] SMS notifications
+- [ ] Multi-language support
 
-The quote calculator is ready to integrate with:
-- **Google Maps API**: For accurate distance calculation
-- **Email Service**: SendGrid, Mailgun, or similar for quote delivery
-- **Payment Gateway**: Stripe, Paystack, or similar
-- **CRM System**: For customer management
-- **Analytics**: Google Analytics for tracking
+## 📞 Support
 
-## Security Considerations
-
-- Form validation on client-side
-- Ready for server-side validation
-- HTTPS recommended in production
-- No sensitive data stored in frontend
-- CSRF protection should be implemented on backend
-
-## Maintenance
-
-### Regular Updates
-- Update pricing quarterly
-- Refresh testimonials regularly
-- Monitor and update links
-- Test on new browser versions
-- Update sitemap when adding new pages
-
-## Deployment
-
-### Recommended Hosting
-- **Static Hosting**: Netlify, Vercel, GitHub Pages
-- **Traditional Hosting**: Shared hosting with FTP
-- **Cloud**: AWS S3, Google Cloud Storage, Azure Storage
-
-### Deployment Steps
-1. Minify CSS and JavaScript files
-2. Optimize all images
-3. Update domain in sitemap.xml
-4. Configure robots.txt
-5. Enable HTTPS
-6. Set up CDN for assets
-7. Configure caching headers
-
-## Troubleshooting
-
-### Images Not Loading
-- Check file paths are correct
-- Verify image files exist in `images/` folder
-- Check browser console for 404 errors
-
-### Animations Not Working
-- Ensure CSS files are loaded correctly
-- Check browser console for JavaScript errors
-- Verify JavaScript files are in correct order
-
-### Quote Calculator Not Responding
-- Check `js/quote.js` is loaded
-- Verify form element IDs match JavaScript
-- Open browser console to check for errors
-
-## License
-
-This website template is provided as-is for Zeexpress. All content and design are proprietary.
-
-## Support & Contact
-
-For website updates or feature requests, contact the development team.
+**WhatsApp**: +234 816 441 8795  
+**Instagram**: @zeexpress.ng  
+**Hours**: 24/7 Available
 
 ---
 
-**Last Updated**: January 2024
-**Version**: 1.0.0
+**Built with ❤️ for Lagos**  
+*Rain. Flood. We Deliver.* 🏍️

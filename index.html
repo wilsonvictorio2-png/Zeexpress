@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Zeexpress - Fast and reliable dispatch services across Nigeria. Same-day delivery, logistics solutions for businesses.">
-    <meta name="keywords" content="dispatch, courier, delivery, logistics, Nigeria">
+    <meta name="description" content="Zeexpress - Fast and reliable bike dispatch services across Lagos. Rain, Flood, We Deliver. Book a rider on WhatsApp.">
+    <meta name="keywords" content="bike dispatch, courier, delivery, Lagos, fast delivery, WhatsApp">
     <meta name="author" content="Zeexpress">
-    <title>Zeexpress - Fast & Reliable Dispatch Services</title>
-    <link rel="favicon" href="images/favicon.png">
+    <title>Zeexpress - Rain. Flood. We Deliver.</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
@@ -17,8 +16,10 @@
     <nav class="navbar">
         <div class="container">
             <div class="nav-brand">
-                <img src="images/logo.png" alt="Zeexpress Logo" class="logo">
-                <h1>Zeexpress</h1>
+                <div class="logo-container">
+                    <div class="logo-icon">🏍️</div>
+                    <h1>Zeexpress</h1>
+                </div>
             </div>
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
@@ -38,47 +39,54 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h2 class="fade-in">Your Package, Our Priority</h2>
-            <p class="fade-in">Fast, reliable dispatch and logistics services across Nigeria</p>
-            <button class="btn btn-primary fade-in" onclick="document.getElementById('quote').scrollIntoView({behavior: 'smooth'})">Get a Quote</button>
+            <h2 class="fade-in">Rain. Flood. We Deliver.</h2>
+            <p class="fade-in">Lagos No Dey Stop! Fast, reliable bike dispatch services across Lagos</p>
+            <div class="hero-buttons fade-in">
+                <a href="https://wa.me/2348164418795" class="btn btn-primary" target="_blank">📱 WhatsApp Us</a>
+                <button class="btn btn-secondary" onclick="document.getElementById('quote').scrollIntoView({behavior: 'smooth'})">Get a Quote</button>
+            </div>
         </div>
-        <img src="images/hero.jpg" alt="Zeexpress Delivery" class="hero-image">
+        <div class="hero-graphic">
+            <div class="bike-emoji">🏍️</div>
+            <div class="decoration">💜</div>
+        </div>
     </section>
 
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
             <h2>Our Services</h2>
+            <p class="section-subtitle">What we can deliver for you</p>
             <div class="services-grid">
                 <div class="service-card slide-up">
-                    <div class="service-icon">🚚</div>
-                    <h3>Same-Day Delivery</h3>
-                    <p>Get your packages delivered the same day within Lagos and surrounding areas.</p>
+                    <div class="service-icon">⚡</div>
+                    <h3>Express Same-Day</h3>
+                    <p>Get your packages delivered within hours. From Surulere to Lekki, we've got Lagos covered.</p>
                 </div>
                 <div class="service-card slide-up">
                     <div class="service-icon">📦</div>
-                    <h3>Interstate Logistics</h3>
-                    <p>Reliable delivery services to major cities across Nigeria.</p>
+                    <h3>General Delivery</h3>
+                    <p>Documents, electronics, food, clothes - we handle all types of packages carefully.</p>
                 </div>
                 <div class="service-card slide-up">
-                    <div class="service-icon">📱</div>
+                    <div class="service-icon">🔐</div>
+                    <h3>Safe & Secure</h3>
+                    <p>Your items are tracked and handled with care from pickup to delivery.</p>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">📍</div>
                     <h3>Real-time Tracking</h3>
-                    <p>Track your shipment in real-time with our advanced tracking system.</p>
+                    <p>Know where your package is at every moment. Transparency guaranteed.</p>
                 </div>
                 <div class="service-card slide-up">
-                    <div class="service-icon">💼</div>
-                    <h3>Business Solutions</h3>
-                    <p>Customized logistics solutions for your business needs.</p>
-                </div>
-                <div class="service-card slide-up">
-                    <div class="service-icon">🔒</div>
-                    <h3>Secure Handling</h3>
-                    <p>Your items are handled with care and delivered safely.</p>
+                    <div class="service-icon">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p>Reach us anytime via WhatsApp. We're always here to help.</p>
                 </div>
                 <div class="service-card slide-up">
                     <div class="service-icon">⭐</div>
-                    <h3>24/7 Support</h3>
-                    <p>Round-the-clock customer support for all your inquiries.</p>
+                    <h3>Trusted by Lagos</h3>
+                    <p>Thousands of satisfied customers across all of Lagos.</p>
                 </div>
             </div>
         </div>
@@ -92,11 +100,11 @@
                 <div class="form-row">
                     <div class="form-group">
                         <label for="pickup">Pickup Location</label>
-                        <input type="text" id="pickup" name="pickup" placeholder="Enter pickup address" required>
+                        <input type="text" id="pickup" name="pickup" placeholder="e.g., Surulere" required>
                     </div>
                     <div class="form-group">
                         <label for="delivery">Delivery Location</label>
-                        <input type="text" id="delivery" name="delivery" placeholder="Enter delivery address" required>
+                        <input type="text" id="delivery" name="delivery" placeholder="e.g., Lekki" required>
                     </div>
                 </div>
                 <div class="form-row">
@@ -109,25 +117,17 @@
                         <select id="type" name="type" required>
                             <option value="">Select type</option>
                             <option value="documents">Documents</option>
-                            <option value="fragile">Fragile Items</option>
+                            <option value="food">Food/Takeaway</option>
                             <option value="electronics">Electronics</option>
+                            <option value="fragile">Fragile Items</option>
                             <option value="general">General Goods</option>
                         </select>
                     </div>
                 </div>
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="service">Service Type</label>
-                        <select id="service" name="service" required>
-                            <option value="">Select service</option>
-                            <option value="same-day">Same-Day Delivery</option>
-                            <option value="next-day">Next-Day Delivery</option>
-                            <option value="standard">Standard (3-5 days)</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Your Email</label>
-                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        <label for="phone">Your Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
                     </div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-large">Calculate Quote</button>
@@ -139,9 +139,9 @@
     <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
-            <h2>Ready to Get Started?</h2>
-            <p>Join hundreds of satisfied customers using Zeexpress for their delivery needs.</p>
-            <button class="btn btn-secondary">Contact Us Today</button>
+            <h2>Ready to Send Something?</h2>
+            <p>Contact us via WhatsApp for instant delivery</p>
+            <a href="https://wa.me/2348164418795" class="btn btn-light" target="_blank">📱 WhatsApp: 08164418795</a>
         </div>
     </section>
 
@@ -152,26 +152,26 @@
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="info-item">
-                        <h4>📍 Address</h4>
-                        <p>Lagos, Nigeria</p>
+                        <h4>📍 Coverage</h4>
+                        <p>Lagos Wide - From Surulere to Lekki, Ikeja to Ajah</p>
                     </div>
                     <div class="info-item">
-                        <h4>📞 Phone</h4>
-                        <p>+234 (0) XXX XXX XXXX</p>
+                        <h4>📱 WhatsApp</h4>
+                        <p><a href="https://wa.me/2348164418795" target="_blank">+234 816 441 8795</a></p>
                     </div>
                     <div class="info-item">
-                        <h4>📧 Email</h4>
-                        <p>info@zeexpress.ng</p>
+                        <h4>📸 Instagram</h4>
+                        <p><a href="https://instagram.com/zeexpress.ng" target="_blank">@zeexpress.ng</a></p>
                     </div>
                     <div class="info-item">
-                        <h4>🕐 Hours</h4>
-                        <p>24/7 Available</p>
+                        <h4>⏰ Hours</h4>
+                        <p>24/7 Available - We Never Stop!</p>
                     </div>
                 </div>
                 <form class="contact-form">
                     <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <input type="tel" placeholder="Your Phone" required>
+                    <textarea placeholder="What do you need delivered?" rows="5" required></textarea>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>
             </div>
@@ -184,7 +184,8 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h4>Zeexpress</h4>
-                    <p>Your trusted dispatch partner for fast and reliable delivery services.</p>
+                    <p>Rain. Flood. We Deliver. 🏍️</p>
+                    <p>Your trusted bike dispatch partner for fast deliveries across Lagos.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Quick Links</h4>
@@ -198,14 +199,13 @@
                 <div class="footer-section">
                     <h4>Follow Us</h4>
                     <div class="social-links">
-                        <a href="#">Facebook</a>
-                        <a href="#">Twitter</a>
-                        <a href="#">Instagram</a>
+                        <a href="https://instagram.com/zeexpress.ng" target="_blank">📸 Instagram</a>
+                        <a href="https://wa.me/2348164418795" target="_blank">💬 WhatsApp</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Zeexpress. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2024 Zeexpress. All rights reserved.</p>
             </div>
         </div>
     </footer>
